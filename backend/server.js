@@ -46,15 +46,31 @@ app.get('/api/init', (req, res) => {
 });
 
 // 获取今日需复习的卡片
+// 获取今日需复习的卡片（包含自动推送新卡片功能）
 app.get('/api/cards/today', (req, res) => {
     const db = readDB();
-    const today = new Date().toDateString();
-    const todayCards = db.cards.filter(c => c.dueDate === today);
-    // 如果今天没卡片，顺手补3个最近未学的
-    if (todayCards.length === 0) {
-        const sorted = [...db.cards].sort((a, b) => a.ease - b.ease);
-        return res.json(sorted.slice(0, 3));
+    if (db.cards.length === 0) {
+        return res.json([]);
     }
+
+    const today = new Date().toDateString();
+    // 1. 过滤出今天需要复习的卡片
+    let todayCards = db.cards.filter(c => c.dueDate === today);
+
+    // 2. 如果今天没有复习任务，则推送“从未学过”的新卡片给用户先学习
+    if (todayCards.length === 0) {
+        // 找出所有 repetitions (复习次数) 为 0 的新卡片
+        const unlearnedCards = db.cards.filter(c => c.repetitions === 0);
+        if (unlearnedCards.length > 0) {
+            // 一次性推送 5 个新词先学，学完之后后端的 SM-2 算法会把它们变成未来的复习任务
+            return res.json(unlearnedCards.slice(0, 5));
+        }
+        
+        // 3. 如果新卡片也学完了，今天所有卡片也都还没到复习时间
+        return res.json([]); 
+    }
+
+    // 4. 如果今天有复习任务，直接返回
     res.json(todayCards);
 });
 
@@ -93,3 +109,28 @@ app.post('/api/cards/review', (req, res) => {
 });
 
 app.listen(PORT, () => console.log(`✅ 后端服务已启动: http://localhost:${PORT}`));
+// 新增卡片接口
+app.post('/api/cards/add', (req, res) => {
+    const { category, keyword, expression } = req.body;
+    if (!keyword || !expression) {
+        return res.status(400).json({ error: "关键词和表述不能为空" });
+    }
+    
+    const db = readDB();
+    // 找到当前最大的 id，加 1 作为新卡片的 id
+    const maxId = db.cards.length > 0 ? Math.max(...db.cards.map(c => c.id)) : 0;
+    const newCard = {
+        id: maxId + 1,
+        category: category || "未分类",
+        keyword,
+        expression,
+        repetitions: 0,
+        ease: 2.5,
+        interval: 0,
+        dueDate: new Date().toDateString()
+    };
+    
+    db.cards.push(newCard);
+    writeDB(db);
+    res.json({ success: true, card: newCard });
+});

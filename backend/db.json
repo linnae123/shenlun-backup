@@ -1,0 +1,1444 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "category": "社会治理类",
+      "keyword": "规范自身行为",
+      "expression": "管好自己的嘴，管好自己的手，管好自己的腿，管好自己的眼",
+      "repetitions": 2,
+      "ease": 2.7,
+      "interval": 6,
+      "dueDate": "Wed Aug 26 2026"
+    },
+    {
+      "id": 2,
+      "category": "社会治理类",
+      "keyword": "转变工作作风 / 坚持服务宗旨",
+      "expression": "坚决扭转官僚主义、形式主义等作风，各项工作要践行以人为本、服务群众的宗旨",
+      "repetitions": 0,
+      "ease": 2.6,
+      "interval": 0,
+      "dueDate": "Thu Aug 20 2026"
+    },
+    {
+      "id": 3,
+      "category": "社会治理类",
+      "keyword": "统筹规划",
+      "expression": "考虑各种情况与可能，提前制定全面、协调、兼顾各方的规划方案",
+      "repetitions": 2,
+      "ease": 2.7,
+      "interval": 6,
+      "dueDate": "Wed Aug 26 2026"
+    },
+    {
+      "id": 4,
+      "category": "社会治理类",
+      "keyword": "事中事后监管",
+      "expression": "针对相关业务活动开展过程中、活动完成后的监管",
+      "repetitions": 1,
+      "ease": 2.7,
+      "interval": 1,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 5,
+      "category": "社会治理类",
+      "keyword": "差别化管理",
+      "expression": "将相关主体划分为不同的类别，并对各类别实行不同的管理方式，防止“千篇一律”",
+      "repetitions": 0,
+      "ease": 2.6,
+      "interval": 0,
+      "dueDate": "Thu Aug 20 2026"
+    },
+    {
+      "id": 6,
+      "category": "社会治理类",
+      "keyword": "上下联动",
+      "expression": "打破上下级部门之间的行政壁垒，推进上下级部门之间“同频共振”，实现统一协同治理",
+      "repetitions": 2,
+      "ease": 2.7,
+      "interval": 6,
+      "dueDate": "Wed Aug 26 2026"
+    },
+    {
+      "id": 7,
+      "category": "社会治理类",
+      "keyword": "并联审批",
+      "expression": "由一个中心协调、组织各责任部门同步审批办理",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 8,
+      "category": "社会治理类",
+      "keyword": "以点带面",
+      "expression": "用一个地方的成功经验来带动成片地方的工作",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 9,
+      "category": "社会治理类",
+      "keyword": "分级分类监管",
+      "expression": "根据不同级别、不同种类的违法行为，安排相应的监督管理办法",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 10,
+      "category": "社会治理类",
+      "keyword": "治理网格化",
+      "expression": "将各辖区按照一定的标准划分成诸多小片区，实现对辖区全方位、全覆盖的服务管理",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 11,
+      "category": "社会治理类",
+      "keyword": "专项监管",
+      "expression": "针对特定领域或行业对象开展监管",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 12,
+      "category": "社会治理类",
+      "keyword": "数字化监管",
+      "expression": "利用信息技术和数字化手段进行监管",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 13,
+      "category": "社会治理类",
+      "keyword": "穿透式监管",
+      "expression": "对相关主体进行监测时能看穿其内部运作风险和管理漏洞等",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 14,
+      "category": "社会治理类",
+      "keyword": "党政同责",
+      "expression": "无论是党委还是政府部门，在监管方面都同样承担职责",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 15,
+      "category": "社会治理类",
+      "keyword": "一网通办",
+      "expression": "整合部门信息和服务事项，使办事群众或企业用一个办事系统就能办成不同领域或类型的业务",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 16,
+      "category": "社会治理类",
+      "keyword": "一窗通办",
+      "expression": "在一个窗口就可以办理多项业务",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 17,
+      "category": "社会治理类",
+      "keyword": "协调共治 / 多元主体共治",
+      "expression": "多主体共同解决一件事，社会、家庭、学校等共同参与",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 18,
+      "category": "社会治理类",
+      "keyword": "专人专管",
+      "expression": "安排某个人专门负责某事或某个项目",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 19,
+      "category": "社会治理类",
+      "keyword": "实事求是",
+      "expression": "对于群众反映的现实存在的问题，不回避、不遮掩",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 20,
+      "category": "社会治理类",
+      "keyword": "痕迹化管理",
+      "expression": "通过保留下来的文字、图片、视频等资料还原干部工作状况",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 21,
+      "category": "社会治理类",
+      "keyword": "管护长效化",
+      "expression": "对某一事物的管理和保护并非“一阵风刮过就了事”，而应该长期推行下去",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 22,
+      "category": "社会治理类",
+      "keyword": "区域协同治理",
+      "expression": "多个区域分工合作，综合运用法治、经济、行政等手段，共同参与环境治理",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 23,
+      "category": "社会治理类",
+      "keyword": "一刀切",
+      "expression": "政府不考虑对象、情况的不同，采取统一的、强制性的做法",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 24,
+      "category": "社会治理类",
+      "keyword": "提升数字素养",
+      "expression": "领导干部要培养互联网思维，提升信息化应用能力，学会运用数字化技术解决日常工作",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 25,
+      "category": "社会治理类",
+      "keyword": "党组织下沉",
+      "expression": "将基层党建引入村民小组，落实支部建在小组上",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 26,
+      "category": "社会治理类",
+      "keyword": "精细化管理",
+      "expression": "将管理内容进一步具体化、详细化，并要求部门严格履行",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 27,
+      "category": "社会治理类",
+      "keyword": "减少行政干预",
+      "expression": "放松对相关企业发展的行政管控，赋予其平等发展的权利",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 28,
+      "category": "社会治理类",
+      "keyword": "信息互通共享",
+      "expression": "各部门管理数据信息能够“无差别”“无障碍”地交流、共用",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Thu Aug 20 2026"
+    },
+    {
+      "id": 29,
+      "category": "社会治理类",
+      "keyword": "简化服务流程",
+      "expression": "删除烦琐、冗杂的服务手续、服务环节，使服务更加便捷",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 30,
+      "category": "社会治理类",
+      "keyword": "推广标准化操作",
+      "expression": "每一项操作程序都要严格统一规范，按照科学、安全的标准执行",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 31,
+      "category": "社会治理类",
+      "keyword": "人性化管理",
+      "expression": "××管理方法的设计和选择考虑不同人群、不同主体的需求",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 32,
+      "category": "社会治理类",
+      "keyword": "夯实基层德治",
+      "expression": "注重发挥家教、家风、道德在基层治理中的作用",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 33,
+      "category": "社会治理类",
+      "keyword": "基层管理组织涣散",
+      "expression": "村党组织处于半瘫痪状态，几乎不开党员大会、不过组织生活",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 34,
+      "category": "社会治理类",
+      "keyword": "庸懒干部",
+      "expression": "“二传手”干部/“佛系”干部",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 35,
+      "category": "社会治理类",
+      "keyword": "科学防治",
+      "expression": "相信科学、依靠科学，尊重科学规律来防御治理",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 36,
+      "category": "社会治理类",
+      "keyword": "精准施策",
+      "expression": "坚持因人、因地、因事而采取不同的政策、措施",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Thu Aug 20 2026"
+    },
+    {
+      "id": 37,
+      "category": "社会治理类",
+      "keyword": "联防联控",
+      "expression": "各地要进一步加强和完善部门间和区域间的联合防控工作",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 38,
+      "category": "社会治理类",
+      "keyword": "群防群治",
+      "expression": "在各级党委、政府领导和专门机关指导下，群众自己组织起来，预防和治理违法犯罪活动",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 39,
+      "category": "社会治理类",
+      "keyword": "坚持严管和厚爱相结合",
+      "expression": "全面从严治党的同时，关爱同志，在心理上疏导，在行动上帮扶",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 40,
+      "category": "社会治理类",
+      "keyword": "精准问责",
+      "expression": "精准发现问题，精准识别问题，精准进行处置、处罚",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 41,
+      "category": "社会治理类",
+      "keyword": "简化审批流程 / 精简审批程序",
+      "expression": "以前办理许可证需要跑很多地方，走完多个审批程序，现在不同了，流程简化了很多",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 42,
+      "category": "社会治理类",
+      "keyword": "拉近干群关系",
+      "expression": "在干部与群众之间真正架起连心桥，真正诠释一家亲",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 43,
+      "category": "社会治理类",
+      "keyword": "监控全域覆盖",
+      "expression": "某县公共安全监控视频应用基本做到城镇道路交叉口无死角、主要道路关键点无盲区",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 44,
+      "category": "社会治理类",
+      "keyword": "基层减负",
+      "expression": "减少基层干部不必要的工作量，减轻他们身上非必要事务性负担，让基层干部从一些无谓的事务中解脱出来",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 45,
+      "category": "社会治理类",
+      "keyword": "加强风险预警",
+      "expression": "要早识别、早发现隐患，从而降低风险带来的负面冲击",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 46,
+      "category": "社会治理类",
+      "keyword": "学思用贯通",
+      "expression": "通过学习、思考和实践，将各个领域的知识和经验相互补充、相互渗透，形成一种系统的、全面的知识结构",
+      "repetitions": 1,
+      "ease": 2.6,
+      "interval": 1,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 47,
+      "category": "社会治理类",
+      "keyword": "坚持群众路线",
+      "expression": "基层干部在工作中始终联系群众，并依据群众意见完善改进工作",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 48,
+      "category": "社会治理类",
+      "keyword": "定期动态调整",
+      "expression": "每月在固定的时间根据环境、需求的变化，对事物、人员、工作等进行对应调整",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 49,
+      "category": "社会治理类",
+      "keyword": "数据壁垒",
+      "expression": "数据信息在共享、流通和交换时存在障碍",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 50,
+      "category": "社会治理类",
+      "keyword": "强化社会监督",
+      "expression": "群众、新闻媒体要加大曝光、举报不法行为的力度",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 51,
+      "category": "社会治理类",
+      "keyword": "转变服务观念",
+      "expression": "个别领导干部要充分认识到政府的管理根本上就是服务，不应以“管理者”自居",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 52,
+      "category": "社会治理类",
+      "keyword": "全生命周期监管",
+      "expression": "对一个产品或项目从设计、生产、使用到报废或回收的整个过程进行全面的监督和管理",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 53,
+      "category": "人文建设类",
+      "keyword": "精准化文化供给",
+      "expression": "某地的文化演出团队在了解群众喜爱哪些节目后，为其送去了喜爱的文化节目",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 54,
+      "category": "人文建设类",
+      "keyword": "普及卫生健康知识",
+      "expression": "向广大市民传播家居卫生、身体锻炼、疾病预防、疾病诊断等方面的知识",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 55,
+      "category": "人文建设类",
+      "keyword": "发掘文化资源价值",
+      "expression": "将蕴藏在文化物品中的内在审美、历史研究等价值充分“释放”出来",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 56,
+      "category": "人文建设类",
+      "keyword": "提升科学素质",
+      "expression": "向大众普及科学知识、科学精神、科学方法和科学意识等，以拓展他们在这些方面的认知",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 57,
+      "category": "人文建设类",
+      "keyword": "优质文化资源下沉",
+      "expression": "将城市中广受好评的文化活动、文化作品等向基层、村镇转移",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 58,
+      "category": "人文建设类",
+      "keyword": "提升群众自救互救意识",
+      "expression": "通过宣传教育，让人民群众在遇到险情时既能保持清醒，依靠自己的力量脱离险境，又能有意识地帮助他人",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 59,
+      "category": "人文建设类",
+      "keyword": "完善文体设施",
+      "expression": "加大投入，对公共图书馆、文化馆、博物馆，以及全民健身中心、公共体育场、健身步道、社会足球场地等进行扩建、更新",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 60,
+      "category": "人文建设类",
+      "keyword": "融合地域文化特色",
+      "expression": "西安将当地的皮影戏、木偶戏等独有文化元素融入经济发展中",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 61,
+      "category": "人文建设类",
+      "keyword": "盘活文化设施",
+      "expression": "把闲置不用的文化礼堂、文化场馆改造成阅读室，前来读书的市民络绎不绝",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 62,
+      "category": "人文建设类",
+      "keyword": "原真性保护",
+      "expression": "真实地保护文化遗产的原始风貌，在保护过程中原样原修，保留原材料、原工艺、原样式",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 63,
+      "category": "人文建设类",
+      "keyword": "鼓励群众自办文化",
+      "expression": "鼓励市民自发组建基层文化表演剧团，开展文化演出活动",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 64,
+      "category": "人文建设类",
+      "keyword": "整体性保护",
+      "expression": "保护文化遗产，不仅是保留其中某一个部分，还要重视周边的整体风貌",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 65,
+      "category": "人文建设类",
+      "keyword": "活化文化",
+      "expression": "让优秀传统文化融入普通百姓生活中，使其得到充分利用",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 66,
+      "category": "人文建设类",
+      "keyword": "尊重民族文化 / 民俗文化",
+      "expression": "在建筑、改造、发展过程中，对少数民族的文化、习惯予以保留、给予尊重",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 67,
+      "category": "人文建设类",
+      "keyword": "丰富文化活动形式",
+      "expression": "某社区举办“猜灯谜比赛”“包粽子比赛”“民乐演奏”等诸多文化活动",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 68,
+      "category": "人文建设类",
+      "keyword": "丰富百姓文化生活",
+      "expression": "闲暇时人们可以读书读报、唱小曲、学舞、学乐器等，市民的文化生活状态大不一样了",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 69,
+      "category": "人文建设类",
+      "keyword": "兼顾经济和文化效益",
+      "expression": "既发展经济，又注重当地古建筑、民间工艺的保护",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 70,
+      "category": "人文建设类",
+      "keyword": "重形式、轻内涵",
+      "expression": "一些文化活动只是虚有其表，单纯为了活动“排场”搞一些看似“新颖”的形式",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 71,
+      "category": "人文建设类",
+      "keyword": "融入现代生活元素",
+      "expression": "融入现代的景、现代的物和现代的人",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 72,
+      "category": "人文建设类",
+      "keyword": "增强文化活动趣味性",
+      "expression": "社区举办的文化活动变得有趣多了",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 73,
+      "category": "人文建设类",
+      "keyword": "文化活动缺乏新意",
+      "expression": "有些地方的文化活动总是停留在传统的唱唱跳跳上，搞活动就是喊一喊、凑一凑，以花灯、小戏、广场舞居多",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 74,
+      "category": "人文建设类",
+      "keyword": "文化活动贴近生活 / 接地气",
+      "expression": "基层举办的文化演出活动，能反映普通民众的生活场景，用大众的生活习惯、用语去演绎",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 75,
+      "category": "人文建设类",
+      "keyword": "普及安全应急知识",
+      "expression": "向大众传播交通安全、地震逃生、火灾逃生、暴雨洪涝逃生等应对紧急情况的常识",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 76,
+      "category": "人文建设类",
+      "keyword": "激发艺术热情",
+      "expression": "部分市民从不喜欢、不明白绘画、文学等，到越来越喜爱，越来越愿意在这上面花时间",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 77,
+      "category": "人文建设类",
+      "keyword": "阅读方式多样",
+      "expression": "除了通过传统纸质图书阅读之外，现在还可以通过手机、电纸书等设备阅读",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 78,
+      "category": "人文建设类",
+      "keyword": "碎片化阅读",
+      "expression": "利用上下班途中、上厕所时间刷刷头条新闻、短评文章等",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 79,
+      "category": "人文建设类",
+      "keyword": "言传身教",
+      "expression": "不仅要在口头上传授，在行动上更要亲力亲为",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 80,
+      "category": "人文建设类",
+      "keyword": "片面理解文化",
+      "expression": "真正的文化精髓没有被大众熟知，而一些细枝末节的文化枝桠被广泛认知",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 81,
+      "category": "人文建设类",
+      "keyword": "文化虚无主义",
+      "expression": "不加分析地盲目否定民族文化，甚至否定一切民族精神文化价值",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 82,
+      "category": "人文建设类",
+      "keyword": "融入传统文化元素",
+      "expression": "某产品在设计时，创造性地将《清明上河图》《金陵十二钗》等融入进来",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 83,
+      "category": "人文建设类",
+      "keyword": "守正创新",
+      "expression": "优秀的传统手艺人要恪守正道，胸怀正气，同时也要与时俱进，敢于推陈出新",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 84,
+      "category": "人文建设类",
+      "keyword": "德艺双馨",
+      "expression": "优秀的传统手艺人要兼具德行和技艺",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 85,
+      "category": "人文建设类",
+      "keyword": "科研诚信",
+      "expression": "如实填写科研申报材料、不夸大研究意义、不伪造研究数据、不剽窃抄袭他人成果等",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 86,
+      "category": "人文建设类",
+      "keyword": "提高学科素养",
+      "expression": "提升对学科概念、原理、规律的掌握程度，对学科的实践运用能力、对学科的治学追求等多个方面的综合能力",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 87,
+      "category": "人文建设类",
+      "keyword": "移风易俗",
+      "expression": "通过社会干预或社会组织协助，破除陋习，培养新的社会风尚",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 88,
+      "category": "人文建设类",
+      "keyword": "铺张浪费",
+      "expression": "在操办婚宴时，为了场面好看而浪费大量的人力和物力",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 89,
+      "category": "人文建设类",
+      "keyword": "文创产品",
+      "expression": "基于文化元素进行创意设计和开发具有文化内涵、创意性和实用价值或艺术价值的产品",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 90,
+      "category": "人文建设类",
+      "keyword": "公共文化空间",
+      "expression": "为公众提供开放性、公益性的文化活动、文化体验和文化交流的场所",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 91,
+      "category": "人文建设类",
+      "keyword": "夜间文旅经济",
+      "expression": "在夜间时段开展的文化和旅游消费活动所形成的经济形态",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 92,
+      "category": "人文建设类",
+      "keyword": "传统技艺传承",
+      "expression": "将民间剪纸、陶艺、年画、皮影、戏曲等技巧、工艺、技术等，传授给一代又一代人，使其能传承下去",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 93,
+      "category": "人文建设类",
+      "keyword": "创新宣传方式",
+      "expression": "以前宣传文化利用宣传栏，现在利用互联网、自媒体平台等，采用更多百姓喜闻乐见的方式",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 94,
+      "category": "人文建设类",
+      "keyword": "推进文旅融合",
+      "expression": "A省将自身传统文化优势和旅游业相结合，打造出“传统文化 + 旅游”的新业态",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 95,
+      "category": "人文建设类",
+      "keyword": "丰富精神生活",
+      "expression": "通过提供更多的文化产品，提升群众的精神境界，让群众的精神世界更精彩",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 96,
+      "category": "人文建设类",
+      "keyword": "无障碍阅读",
+      "expression": "某地区图书馆通过增加语音播报功能、加大针对老年人的馆内图书字号等措施，避免来馆老年人因视力问题而无法阅读",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 97,
+      "category": "人文建设类",
+      "keyword": "遵循公序良俗",
+      "expression": "人们遵守政治、经济、文化等领域的基本秩序，其言行举止符合善良风俗",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 98,
+      "category": "经济高质量发展类",
+      "keyword": "延伸产业链",
+      "expression": "除了苹果脆片，公司还加工酵素、果脯等产品，下一步打算做苹果牙膏、苹果面膜等",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 99,
+      "category": "经济高质量发展类",
+      "keyword": "低空经济",
+      "expression": "通过各种有人和无人驾驶航空器进行载人、载货及其他作业等多场景低空飞行活动的新型经济形态，如无人机配送、空中观光等",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 100,
+      "category": "经济高质量发展类",
+      "keyword": "平台经济",
+      "expression": "以互联网为平台提供各类生产生活服务的经济，如淘宝、天猫、京东、微信、滴滴、携程、支付宝",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 101,
+      "category": "经济高质量发展类",
+      "keyword": "降低融资成本",
+      "expression": "通过优化财务结构、拓宽融资渠道等手段，减少企业在融资过程中所支付的费用",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 102,
+      "category": "经济高质量发展类",
+      "keyword": "拓展应用场景 / 应用场景多元化",
+      "expression": "某产品不仅应用于吃、住、行，还应用于游、购、娱、教、养、顾等方面",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 103,
+      "category": "经济高质量发展类",
+      "keyword": "绿色化改造",
+      "expression": "对生产设备、技术、环节进行改革、优化，使生产活动对环境更加友好",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 104,
+      "category": "经济高质量发展类",
+      "keyword": "资源整合",
+      "expression": "把人力、物力、资金、信息等分散、零碎、相对独立的资源进行重组、分类，建立资源库",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 105,
+      "category": "经济高质量发展类",
+      "keyword": "传统产业绿色转型",
+      "expression": "食品加工工业、纺织服装工业、农林畜牧业、建筑建材工业、机械设备工业、汽车工业、冶金工业等产业摒弃高污染高能耗的发展方式，向资源节约、环境友好的方向转变",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 106,
+      "category": "经济高质量发展类",
+      "keyword": "数实融合",
+      "expression": "数字企业和实体制造业融合发展，推动数字经济与实体经济齐发展",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 107,
+      "category": "经济高质量发展类",
+      "keyword": "破除市场准入壁垒",
+      "expression": "出台法律，取消民营企业产品或服务进入市场的不合理要求和标准",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 108,
+      "category": "经济高质量发展类",
+      "keyword": "普惠融资",
+      "expression": "以可负担的成本，为有金融贷款需求的企业提供相关金融贷款、筹资服务",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 109,
+      "category": "经济高质量发展类",
+      "keyword": "产业多元化",
+      "expression": "某地在坚持传统制造业的同时，还积极打造现代服务业，大力发展特色旅游业",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 110,
+      "category": "经济高质量发展类",
+      "keyword": "优化产品结构",
+      "expression": "某企业根据发展形势，逐步淘汰低端产品，向中高端产品过渡",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 111,
+      "category": "经济高质量发展类",
+      "keyword": "产需精准对接",
+      "expression": "促进产品生产方与需求方达成合作意向，实现按需生产",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 112,
+      "category": "经济高质量发展类",
+      "keyword": "智能化改造",
+      "expression": "引入信息技术、自动化控制等手段，对生产设备、技术、环节进行改革、优化，使生产更加“智慧”",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 113,
+      "category": "经济高质量发展类",
+      "keyword": "配置专项资源",
+      "expression": "某地对绿色低碳产业给予专门、特定的人力、物力、财力支持",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 114,
+      "category": "经济高质量发展类",
+      "keyword": "全过程服务",
+      "expression": "某地对本地企业提供产前咨询、产中辅助、产后推销等服务",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 115,
+      "category": "经济高质量发展类",
+      "keyword": "产能置换",
+      "expression": "某地在淘汰一些落后产能企业的同时，引导现代化生产企业置换现代技术",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 116,
+      "category": "经济高质量发展类",
+      "keyword": "公平参与竞争",
+      "expression": "制定政策，让中小企业与大型企业拥有同等的参与市场竞争、争取经营发展的机会",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 117,
+      "category": "经济高质量发展类",
+      "keyword": "多元融资筹资",
+      "expression": "通过贷款、发债、股票、私募股权等方式筹集资金",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 118,
+      "category": "经济高质量发展类",
+      "keyword": "柔性生产",
+      "expression": "系统会根据订单的需求量弹性调整各条流水线的产能",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 119,
+      "category": "经济高质量发展类",
+      "keyword": "政银企合作",
+      "expression": "政府引导各大银行根据企业需求，提供金融服务",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 120,
+      "category": "经济高质量发展类",
+      "keyword": "新旧动能转换",
+      "expression": "新模式代替旧模式、新业态代替旧业态、新技术代替旧技术等",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 121,
+      "category": "经济高质量发展类",
+      "keyword": "产教融合",
+      "expression": "当地职业学校根据所设专业，积极开办专业产业，把产业与教学密切结合",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 122,
+      "category": "经济高质量发展类",
+      "keyword": "政产学研融合",
+      "expression": "促进政府服务、企业生产、学校教育、科研机构等相互配合、扶持",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 123,
+      "category": "经济高质量发展类",
+      "keyword": "制造业高端化",
+      "expression": "轻纺工业、资源加工业、电子制造业等要向高、精、尖转型，不可一直处在“低处”",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 124,
+      "category": "经济高质量发展类",
+      "keyword": "生产性服务业",
+      "expression": "交通运输业、现代物流业、金融服务业、信息服务业、高技术服务业和商务服务业等服务生产建设的产业",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 125,
+      "category": "经济高质量发展类",
+      "keyword": "共享减负",
+      "expression": "基于共享经济的制造模式，按照公平、透明的原则，将制造业的闲置资源合理匹配、共享",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 126,
+      "category": "经济高质量发展类",
+      "keyword": "创意营销",
+      "expression": "将新颖的想法融入产品的宣传和销售中",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 127,
+      "category": "经济高质量发展类",
+      "keyword": "异业结合",
+      "expression": "很多商家选择了抱团取暖，这些不同商业形态“团”在一起",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 128,
+      "category": "经济高质量发展类",
+      "keyword": "产业集聚",
+      "expression": "某地采取措施，吸引诸多产业入驻，实现集中发展",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 129,
+      "category": "经济高质量发展类",
+      "keyword": "防范金融风险",
+      "expression": "采取措施，防止金融行业出现危机",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 130,
+      "category": "经济高质量发展类",
+      "keyword": "现代服务业",
+      "expression": "金融服务、商务服务、政务服务、信息技术与网络通信服务、教育培训服务、物流服务，以及新技术改造过的传统服务等",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 131,
+      "category": "经济高质量发展类",
+      "keyword": "盘活存量资产",
+      "expression": "某地采取一系列扶持激励措施，让本地还在“沉睡”的绿色低碳资产流入市场，再次获得“生机”",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 132,
+      "category": "经济高质量发展类",
+      "keyword": "激发消费活力",
+      "expression": "用合理的价格引导消费者消费，以优惠活动增加消费者投入，进一步提高消费者购买欲望",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 133,
+      "category": "经济高质量发展类",
+      "keyword": "创新服务方式",
+      "expression": "利用互联网平台、信息化技术，转变过去服务企业的方式，推出更为新颖的方式",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 134,
+      "category": "经济高质量发展类",
+      "keyword": "多业态融合",
+      "expression": "不同领域、不同行业的业态彼此互联，深度融合",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 135,
+      "category": "经济高质量发展类",
+      "keyword": "降低融资门槛",
+      "expression": "金融机构放宽企业贷款的资质与条件",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 136,
+      "category": "经济高质量发展类",
+      "keyword": "产业结构调整",
+      "expression": "从第一、二产业向第三产业转变，第三产业占比高",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 137,
+      "category": "经济高质量发展类",
+      "keyword": "集约化经营",
+      "expression": "以效益为前提，重组经营要素，实现以最小的成本获得最大的投资回报",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 138,
+      "category": "经济高质量发展类",
+      "keyword": "开拓产业发展空间",
+      "expression": "某公司在继续发展主营业务的基础上，逐步向生物医药、人工智能、商用地产开发等多个领域延伸业务",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 139,
+      "category": "经济高质量发展类",
+      "keyword": "丰富交易主体",
+      "expression": "放宽对谈市场交易的门槛限制，让更多个人、组织、企业成为交易的投资人、筹资人和中介人",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 140,
+      "category": "经济高质量发展类",
+      "keyword": "前瞻性技术研发",
+      "expression": "具有面向未来的视角和预见性的能力，进行技术研发和创新，从而主动地去影响和塑造未来",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 141,
+      "category": "经济高质量发展类",
+      "keyword": "专利产业化",
+      "expression": "某企业积极开发专利技术，将其应用于实际生产和服务中，并形成规模化生产、专业化经营、社会化服务和资产化管理的综合产业链的过程",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 142,
+      "category": "经济高质量发展类",
+      "keyword": "传统产业改造升级",
+      "expression": "采用先进工艺，对制鞋、制衣、机械等产业进行改造，促使生产效率和产品质量提高",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 143,
+      "category": "经济高质量发展类",
+      "keyword": "恶意抢注商标",
+      "expression": "以获利等为目的，用不正当手段抢先注册他人在该领域已使用并有一定影响力的商标、域名或商号",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    },
+    {
+      "id": 144,
+      "category": "经济高质量发展类",
+      "keyword": "多元化经营模式",
+      "expression": "某企业最初只是独立经营，现在探索出了入股分红、托养代管、借种收草等经营模式",
+      "repetitions": 0,
+      "ease": 2.5,
+      "interval": 0,
+      "dueDate": "Fri Aug 21 2026"
+    }
+  ]
+}
